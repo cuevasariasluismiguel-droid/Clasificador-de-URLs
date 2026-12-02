@@ -6,3 +6,9 @@ Este clasificador clasifica los siguientes dominios:
 - Si inicia con HTTPS.
   
 - Si termina con .com (comercial), .edu (educativo) o .org (organizativo).
+
+
+  Autor:
+
+  Estudiante de Desarrollo de Software.
+
